@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "sign_to_index": {
+    "blank": 0,
+    "Correct": 1,
+    "fuck_off": 2,
+    "hello": 3,
+    "Help": 4,
+    "Hug": 5,
+    "namaste": 6,
+    "Nice": 7,
+    "No": 8,
+    "thanks": 9
+  }
+}
